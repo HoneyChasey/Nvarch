@@ -1,3 +1,4 @@
 .DS_Store
 nvarch-config/.config/nvim/lazy-lock.json
 .direnv
+nvim-pack-lock.json
