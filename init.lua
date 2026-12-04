@@ -14,7 +14,7 @@ require("plugins.init")
 
 
 
-vim.cmd.colorscheme("everforest") -- change here your default theme
+vim.cmd.colorscheme("rose-pine-moon") -- change here your default theme
 
 vim.schedule(function()
   require "mappings"

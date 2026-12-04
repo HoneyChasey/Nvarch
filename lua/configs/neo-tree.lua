@@ -1,6 +1,9 @@
 require("neo-tree").setup({
   window = {
     position = "right", -- open the tree on the right side
+    mappings = {
+      ["v"] = "open_vsplit",
+    },
   },
   filesystem = {
     filtered_items = {
