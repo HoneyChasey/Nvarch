@@ -1,6 +1,8 @@
 # nvim-config
 
 
+<img src=".github/demo.png" alt="Demo png" width="400">
+
 ## Installation
 
 ```sh
