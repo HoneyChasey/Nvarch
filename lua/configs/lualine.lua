@@ -14,9 +14,8 @@ require('lualine').setup {
 
   sections = {
     lualine_a = {},
-    lualine_b = { 'branch', 'diff', 'diagnostics' },
-    lualine_c = { { 'filename', path = 1 } },
-    lualine_x = {
+    lualine_b = {},
+    lualine_c = {
       -- LSP status (dimmed when no client is attached)
       {
         function() return '󰒋' end,
@@ -25,8 +24,16 @@ require('lualine').setup {
           return 'Comment'
         end,
       },
-      -- Current Vim mode (NORMAL, INSERT, VISUAL...)
-      { 'mode', fmt = function(str) return '--' .. str .. '--' end },
+
+      {
+        function() return '✓' end,
+        cond = function() return #vim.diagnostic.get(0) == 0 end,
+      },
+      'diagnostics',
+      'branch',
+      'diff',
+    },
+    lualine_x = {
       -- Coding session duration
       {
         function()
@@ -34,6 +41,11 @@ require('lualine').setup {
           return string.format('󱑆 %dh%02dm', math.floor(secs / 3600), math.floor(secs % 3600 / 60))
         end,
       },
+      -- line:column
+      { function() return vim.fn.line('.') .. ':' .. vim.fn.charcol('.') end },
+      { 'filetype', icons_enabled = false },
+      -- Current Vim mode (NORMAL, INSERT, VISUAL...)
+      { 'mode', fmt = function(str) return '-- ' .. str .. ' --' end },
     },
     lualine_y = {},
     lualine_z = {},
