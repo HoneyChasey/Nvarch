@@ -1,7 +1,7 @@
 # nvim-config
 
 
-<img src=".github/demo.png" alt="Demo png" width="400">
+<img src=".github/assets/demo.png" alt="Demo png" width="400">
 
 ## Installation
 
