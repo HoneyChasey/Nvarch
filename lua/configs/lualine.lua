@@ -64,7 +64,7 @@ require('lualine').setup {
     lualine_a = {
       {
         'buffers',
-        show_filename_only = false,
+        show_filename_only = true,
         symbols = { modified = ' ●', alternate_file = '', directory = '' },
       },
     },
