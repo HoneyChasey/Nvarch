@@ -3,6 +3,9 @@ require("noice").setup({
     bottom_search = true,
   },
   routes = {
+    -- Hide notification popups (errors stay visible) and "file written" messages
+    { filter = { event = "notify", ["not"] = { kind = "error" } }, opts = { skip = true } },
+    { filter = { event = "msg_show", kind = "bufwrite" }, opts = { skip = true } },
     -- Hide yank / paste / undo messages ("3 lines yanked", "5 more lines", "2 fewer lines", ...)
     {
       filter = {

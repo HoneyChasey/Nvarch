@@ -36,6 +36,10 @@
       "rev": "c689958744a93851b870e17ede7e9cbd28bc7cf8",
       "src": "https://github.com/dracula/vim"
     },
+    "dropbar.nvim": {
+      "rev": "3b82a6fe9a3b600c7f897df90a562ff44f58f4f5",
+      "src": "https://github.com/Bekaboo/dropbar.nvim"
+    },
     "everforest-nvim": {
       "rev": "a0e9edc57379e8feafc6ba207c26dbb12fc1b6d8",
       "src": "https://github.com/neanias/everforest-nvim"

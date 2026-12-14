@@ -52,7 +52,7 @@ require('lualine').setup {
     lualine_a = {
       {
         'buffers',
-        show_filename_only = true,
+        show_filename_only = false,
         symbols = { modified = ' ●', alternate_file = '', directory = '' },
       },
     },
