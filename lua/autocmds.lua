@@ -47,7 +47,13 @@ end, {})
 
 -- lock terminal height so it stays at the bottom with its size when other windows close
 autocmd("TermOpen", {
-  callback = function()
+  callback = function(args)
     vim.wo.winfixheight = true
+    vim.bo[args.buf].buflisted = false -- hides terminals from the lualine tabline
+
+    -- buffer-local <Nop> overrides the global buffer mappings inside terminals
+    for _, lhs in ipairs({ "<Tab>", "<S-Tab>", "<leader>x", "<leader>b" }) do
+      vim.keymap.set("n", lhs, "<Nop>", { buffer = args.buf })
+    end
   end,
 })

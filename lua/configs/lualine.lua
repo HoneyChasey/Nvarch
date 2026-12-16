@@ -9,7 +9,8 @@ require('lualine').setup {
     component_separators = '',
     section_separators = '',
     globalstatus = true,
-    disabled_filetypes = { statusline = { 'dashboard' } },
+    disabled_filetypes = { statusline = { 'dashboard'} },
+    disabled_buftypes = { 'terminal' },
   },
 
   sections = {
